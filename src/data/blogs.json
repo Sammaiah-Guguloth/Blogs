@@ -1,0 +1,138 @@
+[
+    {
+      "id": 1,
+      "title": "Getting Started with React",
+      "description": "Learn the basics of React and why it’s so powerful.",
+      "thumbnail": "https://placehold.co/600x400?text=React",
+      "content": "React is a JavaScript library for building user interfaces. It allows developers to create reusable UI components and manage state effectively. This blog will cover React components, props, state, and lifecycle methods to get you started.",
+      "category": "React",
+      "tags": ["react", "javascript", "frontend"]
+    },
+    {
+      "id": 2,
+      "title": "Mastering TailwindCSS",
+      "description": "A guide to making your UI modern and responsive with TailwindCSS.",
+      "thumbnail": "https://placehold.co/600x400?text=TailwindCSS",
+      "content": "TailwindCSS is a utility-first CSS framework that makes styling faster and more consistent. In this post, we’ll explore responsive design, custom themes, and how to speed up your workflow.",
+      "category": "CSS",
+      "tags": ["css", "tailwind", "design"]
+    },
+    {
+      "id": 3,
+      "title": "JavaScript ES6 Features You Must Know",
+      "description": "From let/const to arrow functions, explore essential ES6 features.",
+      "thumbnail": "https://placehold.co/600x400?text=JavaScript",
+      "content": "ES6 introduced many new features like arrow functions, template literals, destructuring, and promises. This blog walks through each with examples to make your code cleaner and more modern.",
+      "category": "JavaScript",
+      "tags": ["javascript", "es6", "programming"]
+    },
+    {
+      "id": 4,
+      "title": "Building REST APIs with Node.js",
+      "description": "A beginner-friendly guide to creating REST APIs using Node.js and Express.",
+      "thumbnail": "https://placehold.co/600x400?text=Node.js",
+      "content": "Node.js with Express makes building APIs simple and powerful. We'll walk through setting up an Express server, defining routes, handling requests, and connecting to a database.",
+      "category": "Backend",
+      "tags": ["nodejs", "express", "api"]
+    },
+    {
+      "id": 5,
+      "title": "Responsive Design Best Practices",
+      "description": "Learn techniques to make websites look great on all devices.",
+      "thumbnail": "https://placehold.co/600x400?text=Responsive+Design",
+      "content": "Responsive design ensures your website works on mobile, tablet, and desktop. We’ll cover flexible grids, media queries, and modern CSS units like rem and vh/vw.",
+      "category": "CSS",
+      "tags": ["responsive", "css", "design"]
+    },
+    {
+      "id": 6,
+      "title": "Understanding React Hooks",
+      "description": "Hooks simplify state and lifecycle management in React.",
+      "thumbnail": "https://placehold.co/600x400?text=React+Hooks",
+      "content": "React Hooks like useState, useEffect, and useContext make managing state easier without classes. This blog explains common hooks and real-world use cases.",
+      "category": "React",
+      "tags": ["react", "hooks", "frontend"]
+    },
+    {
+      "id": 7,
+      "title": "Git & GitHub Crash Course",
+      "description": "Master version control and collaboration with GitHub.",
+      "thumbnail": "https://placehold.co/600x400?text=Git+%26+GitHub",
+      "content": "Git is essential for developers. Learn about repositories, branching, merging, pull requests, and resolving conflicts while collaborating on projects with GitHub.",
+      "category": "Tools",
+      "tags": ["git", "github", "version-control"]
+    },
+    {
+      "id": 8,
+      "title": "Deploying Websites with Netlify",
+      "description": "Learn how to host your frontend projects for free.",
+      "thumbnail": "https://placehold.co/600x400?text=Netlify",
+      "content": "Netlify is a great platform to deploy frontend apps quickly. We’ll go through deployment, CI/CD, environment variables, and setting up custom domains.",
+      "category": "Deployment",
+      "tags": ["netlify", "hosting", "frontend"]
+    },
+    {
+      "id": 9,
+      "title": "Asynchronous JavaScript Explained",
+      "description": "Promises, async/await, and callbacks simplified.",
+      "thumbnail": "https://placehold.co/600x400?text=Async+JavaScript",
+      "content": "JavaScript is single-threaded but handles async operations with callbacks, promises, and async/await. This blog demystifies async programming with examples.",
+      "category": "JavaScript",
+      "tags": ["async", "promises", "javascript"]
+    },
+    {
+      "id": 10,
+      "title": "Intro to MongoDB for Beginners",
+      "description": "Learn the basics of MongoDB, a NoSQL database.",
+      "thumbnail": "https://placehold.co/600x400?text=MongoDB",
+      "content": "MongoDB stores data in JSON-like documents. We’ll explore collections, documents, CRUD operations, and connecting MongoDB with Node.js.",
+      "category": "Database",
+      "tags": ["mongodb", "database", "nosql"]
+    },
+    {
+      "id": 11,
+      "title": "CSS Grid vs Flexbox",
+      "description": "When to use Grid and when to use Flexbox?",
+      "thumbnail": "https://placehold.co/600x400?text=CSS+Grid+vs+Flexbox",
+      "content": "CSS Grid and Flexbox both help with layouts. Grid is for two-dimensional layouts, while Flexbox is for one-dimensional. Learn use cases and best practices.",
+      "category": "CSS",
+      "tags": ["css", "grid", "flexbox"]
+    },
+    {
+      "id": 12,
+      "title": "Debugging JavaScript Like a Pro",
+      "description": "Learn how to effectively debug JS with Chrome DevTools.",
+      "thumbnail": "https://placehold.co/600x400?text=Debug+JavaScript",
+      "content": "Debugging is key for developers. Explore console methods, breakpoints, network inspection, and performance profiling using Chrome DevTools.",
+      "category": "JavaScript",
+      "tags": ["javascript", "debugging", "devtools"]
+    },
+    {
+      "id": 13,
+      "title": "Introduction to TypeScript",
+      "description": "A beginner’s guide to strongly typed JavaScript.",
+      "thumbnail": "https://placehold.co/600x400?text=TypeScript",
+      "content": "TypeScript is a superset of JavaScript that adds types for better safety. Learn interfaces, types, and why TypeScript improves large-scale projects.",
+      "category": "TypeScript",
+      "tags": ["typescript", "javascript", "frontend"]
+    },
+    {
+      "id": 14,
+      "title": "Authentication in MERN Stack",
+      "description": "Implement login & signup in a MERN application.",
+      "thumbnail": "https://placehold.co/600x400?text=MERN+Auth",
+      "content": "Authentication is a key part of any app. We’ll implement JWT-based login, signup, and protected routes in a MERN stack project.",
+      "category": "Fullstack",
+      "tags": ["mern", "auth", "jwt"]
+    },
+    {
+      "id": 15,
+      "title": "State Management with Redux Toolkit",
+      "description": "Simplify global state management in React apps.",
+      "thumbnail": "https://placehold.co/600x400?text=Redux+Toolkit",
+      "content": "Redux Toolkit makes managing global state easier and less verbose. Learn slices, actions, reducers, and integrating Redux into React projects.",
+      "category": "React",
+      "tags": ["redux", "state-management", "react"]
+    }
+  ]
+  
